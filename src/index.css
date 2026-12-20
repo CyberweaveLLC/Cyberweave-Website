@@ -1592,6 +1592,12 @@ a {
   color: #52525b;
 }
 
+[data-theme="light"] .contact-section .primary-button,
+[data-theme="light"] .contact-section .secondary-button {
+  background: #18181b;
+  color: #ffffff;
+}
+
 [data-theme="light"] .contact-status {
   color: #6d28d9;
 }
